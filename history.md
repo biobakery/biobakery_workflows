@@ -3,6 +3,8 @@
 
 ## v3.2 (TBD) ###
 
+* Add QC report labels and descriptions for the KneadData hg38 + decoys (default since KneadData v0.12.5), T2T-CHM13v2.0 and hg37 human databases
+* Recommend KneadData v0.12.5+ with the hg38 + decoys human database; tested with bowtie2 v2.5.5
 * Add the assembly workflow for MAG and SGB generation (ported from the sgb_pipeline branch and renamed to assembly)
 * Add assembly_tasks helper scripts (checkm, Mash clustering, GC and N50 stats, taxonomy and abundance merging) used by the assembly workflow
 * Install assembly_tasks under the install prefix so the assembly workflow can locate them when run from bin

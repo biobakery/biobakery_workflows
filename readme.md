@@ -128,6 +128,11 @@ variables need to be set.
 -   Shotgun workflows: `KNEADDATA_DB_HUMAN_GENOME`,
     `KNEADDATA_DB_RIBOSOMAL_RNA`, `KNEADDATA_DB_HUMAN_TRANSCRIPTOME`,
     `STRAINPHLAN_DB_REFERENCE`, and `STRAINPHLAN_DB_MARKERS`.
+    The recommended `KNEADDATA_DB_HUMAN_GENOME` is the KneadData hg38 + decoys
+    bowtie2 database (the default `kneaddata_database --download human_genome bowtie2`
+    since KneadData v0.12.5). The T2T-CHM13v2.0 database
+    (`Homo_sapiens_hg39_T2T_Bowtie2_v2.0.tar.gz`) is an alternative; see the
+    [KneadData readme](https://github.com/biobakery/kneaddata) for download links.
 -   16s workflows: `GREEN_GENES_USEARCH_DB`, `GREEN_GENES_FASTA_DB`, and
     `GREEN_GENES_TAXONOMY_DB`.
     
@@ -227,7 +232,7 @@ to optimize the workflow run based on your computing resources.
 
 **Requirements**
 
-1.  [KneadData](https://github.com/biobakery/kneaddata) (v0.12.0+)
+1.  [KneadData](https://github.com/biobakery/kneaddata) (v0.12.0+; v0.12.5+ recommended)
     1.  Install with: `$ conda install -c biobakery kneaddata` OR
         `$ pip install kneaddata`
 2.  [MetaPhlAn](https://github.com/biobakery/metaphlan)
@@ -306,7 +311,7 @@ The workflow by default expects input files with the extension
 
 **Requirements**
 
-1.  [KneadData](https://github.com/biobakery/kneaddata) (v0.12.0+)
+1.  [KneadData](https://github.com/biobakery/kneaddata) (v0.12.0+; v0.12.5+ recommended)
     1.  Install with: `$ conda install -c biobakery kneaddata` OR
         `$ pip install kneaddata`
 2.  [MetaPhlAn](https://github.com/biobakery/metaphlan)
@@ -479,7 +484,7 @@ assessment, and then creates a final annotated contig file.
 
 **Requirements**
 
-1.  [KneadData](https://github.com/biobakery/kneaddata) (v0.12.0+)
+1.  [KneadData](https://github.com/biobakery/kneaddata) (v0.12.0+; v0.12.5+ recommended)
     1.  Install with: `$ conda install -c biobakery kneaddata` OR
         `$ pip install kneaddata`
 2.  [SPAdes](http://cab.spbu.ru/software/spades/)

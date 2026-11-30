@@ -499,6 +499,7 @@ def qc_read_counts(document, file):
     columns=[name.replace("Homo_sapiens_hg38","hg38") for name in columns]
     columns=[name.replace("human_hg38_refMrna","mRNA") for name in columns]
     columns=[name.replace("hg37_and_human_contamination","hg37") for name in columns]
+    columns=[name.replace("GCA_009914755.4_T2T","T2T") for name in columns]
     
     # change the names of the raw and trimmed columns (to include case)
     columns=[name.replace("raw","Raw").replace("trimmed","Trim").replace("decontaminated","") for name in columns]
@@ -747,6 +748,12 @@ class ShotGun(Workflow):
     captions["qc_databases"]={}
     captions["qc_databases"]["hg38"]="The human genome database is used to remove "+\
         "reads originating from the host DNA."
+    captions["qc_databases"]["hg38_decoys"]="The human genome database (hg38 GRCh38.p14 plus the hs38d1 "+\
+        "and hs37d5 decoy sequences) is used to remove reads originating from the host DNA."
+    captions["qc_databases"]["T2T"]="The human genome database (T2T-CHM13v2.0) is used to remove "+\
+        "reads originating from the host DNA."
+    captions["qc_databases"]["hg37"]="The human genome database (hg37 plus human contamination "+\
+        "sequences) is used to remove reads originating from the host DNA."
     captions["qc_databases"]["mRNA"]="The human transcriptome (hg38 mRNA) database "+\
         "is used to remove reads originating from host gene isoforms."
     captions["qc_databases"]["rRNA"]="The SILVA (rRNA) database is used to remove "+\
